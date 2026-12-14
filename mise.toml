@@ -1,5 +1,5 @@
 [tools]
-dprint = "0.66.1"
+dprint = "0.66.2"
 fzf = "0.75.0"
 python = "3.15.2"
 shellcheck = "0.11.0"
